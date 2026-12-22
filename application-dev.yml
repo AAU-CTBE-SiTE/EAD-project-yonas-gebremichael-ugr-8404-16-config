@@ -1,0 +1,10 @@
+﻿# Local development profile (SPRING_PROFILES_ACTIVE=dev)
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+
+management:
+  otlp:
+    tracing:
+      endpoint: http://localhost:4318/v1/traces

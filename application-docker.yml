@@ -1,0 +1,10 @@
+﻿# Docker Compose profile (SPRING_PROFILES_ACTIVE=docker)
+eureka:
+  client:
+    service-url:
+      defaultZone: http://eureka-server:8761/eureka/
+
+management:
+  otlp:
+    tracing:
+      endpoint: http://jaeger:4318/v1/traces
